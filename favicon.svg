@@ -1,20 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="psGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#4f46e5" />
-      <stop offset="100%" stop-color="#0ea5e9" />
+    <linearGradient id="obsidianBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3e3b3" />
+      <stop offset="50%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#b68a28" />
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#psGrad)" />
+  <!-- Deep obsidian base -->
+  <rect width="64" height="64" rx="14" fill="url(#obsidianBg)" />
+  <!-- Fine hairline gold architectural frame -->
+  <rect x="4.5" y="4.5" width="55" height="55" rx="10.5" stroke="url(#goldAccent)" stroke-width="1.5" stroke-opacity="0.85" />
+  <!-- Refined editorial serif monogram -->
   <text
     x="50%"
-    y="54%"
+    y="53%"
     text-anchor="middle"
     dominant-baseline="middle"
-    fill="#ffffff"
-    font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif"
-    font-weight="800"
-    font-size="28"
-    letter-spacing="-1.5"
+    fill="url(#goldAccent)"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-weight="700"
+    font-size="27"
+    letter-spacing="1.5"
   >PS</text>
 </svg>
