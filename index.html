@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pratyush Sharma — Web Developer & UI/UX Designer</title>
+  <meta
+    name="description"
+    content="Pratyush Sharma designs and builds fast, modern websites and UI/UX for local businesses and growing brands."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Pratyush Sharma Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Pratyush Sharma</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark or light theme"
+          title="Toggle theme"
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Free Mockup</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Get a Free Mockup</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Available for Local Business &amp; Freelance Projects</span>
+          </div>
+
+          <h1>
+            Websites &amp; UI/UX That Turn Local Visitors Into
+            <span class="gradient-text">Paying Customers.</span>
+          </h1>
+
+          <p class="hero-sub">
+            I’m <strong>Pratyush Sharma</strong>, a web developer and UI/UX designer. I help
+            clinics, gyms, cafes, coaching centers, and local brands launch fast, mobile-first
+            websites that bring real calls, bookings, and walk-ins.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Request Free Homepage Concept</a>
+            <a href="#work" class="btn btn-outline">See Live Projects</a>
+          </div>
+
+          <ul class="trust-strip" aria-label="Key benefits">
+            <li>Mobile-First Design</li>
+            <li>WhatsApp &amp; Maps Ready</li>
+            <li>5–7 Day Launch</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="What you get">
+          <div class="hero-card-header">
+            <span class="mono-tag">LOCAL BUSINESS IMPACT</span>
+            <span class="status-badge">Fast Turnaround</span>
+          </div>
+          <h2>Why businesses lose customers online</h2>
+          <ul class="impact-list">
+            <li>
+              <span class="impact-icon">✕</span>
+              <div>
+                <strong>No website or outdated layout</strong>
+                <p>Customers check Google Maps, don’t trust the link, and pick a competitor.</p>
+              </div>
+            </li>
+            <li>
+              <span class="impact-icon">✕</span>
+              <div>
+                <strong>Slow &amp; broken on mobile</strong>
+                <p>Over 80% of local searches happen on phones—pinch-zooming kills inquiries.</p>
+              </div>
+            </li>
+            <li class="impact-positive">
+              <span class="impact-icon">✓</span>
+              <div>
+                <strong>What I build instead</strong>
+                <p>Clean UI, instant load speed, clear services, and 1-tap WhatsApp/Call booking.</p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">SERVICES</span>
+          <h2>Everything your business needs to look credible online</h2>
+          <p>Designed from scratch for your brand—no bloated templates or confusing jargon.</p>
+        </div>
+
+        <div class="cards-grid cols-4">
+          <article class="card">
+            <div class="card-icon">01</div>
+            <h3>Business Landing Pages</h3>
+            <p>
+              High-converting 1-page websites tailored for clinics, gyms, salons, cafes, and
+              consultants with clear pricing and instant contact buttons.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">02</div>
+            <h3>Website Redesigns</h3>
+            <p>
+              Already have a slow or outdated website? I redesign the UI/UX to make it modern,
+              trustworthy, and effortless to use on mobile.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">03</div>
+            <h3>UI/UX Design</h3>
+            <p>
+              Clean layouts, readable typography, and intuitive user flows built so visitors
+              immediately understand what you offer and how to reach you.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">04</div>
+            <h3>Lead &amp; Map Integration</h3>
+            <p>
+              Direct WhatsApp chat buttons, Google Maps embeds, click-to-call actions, and inquiry
+              forms routed straight to your phone or inbox.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">SELECTED WORK</span>
+          <h2>Live web applications &amp; UI/UX builds</h2>
+          <p>
+            Real deployed projects from my GitHub—built with clean interfaces, responsive layouts,
+            and production-ready code.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: TraceVision -->
+          <article class="project-card">
+            <div class="project-preview preview-indigo">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <small>tracevision-dun.vercel.app</small>
+              </div>
+              <div class="preview-body">
+                <span class="preview-pill">Security &amp; UI/UX</span>
+                <h4>TraceVision</h4>
+                <p>Zero-Trust Client-Side Privacy Firewall</p>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-tag">HTML • CSS • JS • UI/UX</span>
+              </div>
+              <h3>TraceVision — Privacy Firewall</h3>
+              <p>
+                A 100% browser-based data sanitization tool featuring glassmorphic dark UI,
+                real-time risk gauge, and instant redaction workflows.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://tracevision-dun.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  Live Demo ↗
+                </a>
+                <a
+                  href="https://github.com/pratyush-sh07/TraceVision"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: QueryCore -->
+          <article class="project-card">
+            <div class="project-preview preview-emerald">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <small>query-core.vercel.app</small>
+              </div>
+              <div class="preview-body">
+                <span class="preview-pill">Full-Stack Web App</span>
+                <h4>QueryCore</h4>
+                <p>High-Performance Data Query Platform</p>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-tag">FULL-STACK • WEB UI</span>
+              </div>
+              <h3>QueryCore — Data Platform</h3>
+              <p>
+                Clean, responsive interface for running and inspecting fast data queries with a
+                focus on clarity, speed, and developer usability.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://query-core.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  Live Demo ↗
+                </a>
+                <a
+                  href="https://github.com/pratyush-sh07/QueryCore"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: HerGuard -->
+          <article class="project-card">
+            <div class="project-preview preview-amber">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <small>Android APK • Women Safety</small>
+              </div>
+              <div class="preview-body">
+                <span class="preview-pill">Mobile App (APK)</span>
+                <h4>HerGuard</h4>
+                <p>Voice-Triggered Women Safety App</p>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-tag">ANDROID APK • VOICE TRIGGER</span>
+              </div>
+              <h3>HerGuard — Women Safety</h3>
+              <p>
+                Android safety application that listens for emergency voice keywords like
+                &ldquo;help help&rdquo; to trigger rapid SOS alerts when it matters most.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/pratyush-sh07/HerGuard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">HOW WE WORK</span>
+          <h2>From idea to live website in 4 simple steps</h2>
+          <p>Zero technical headache for you—I handle design, coding, and launch.</p>
+        </div>
+
+        <div class="cards-grid cols-4">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Free Concept</h3>
+            <p>Share your business details and I’ll send a quick homepage preview before you commit.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Design &amp; Build</h3>
+            <p>I design the UI/UX and code your mobile-friendly site with your branding and photos.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Review &amp; Refine</h3>
+            <p>You test the live preview link on your phone and suggest any text or layout tweaks.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <h3>Go Live</h3>
+            <p>Your site goes live on your domain with WhatsApp, Google Maps, and basic SEO ready.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">TRANSPARENT PRICING</span>
+          <h2>Simple, affordable packages for local businesses</h2>
+          <p>40% advance to start, 60% only after you approve the final live website.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <span class="mono-tag">STARTER</span>
+            <h3>1-Page Business Site</h3>
+            <div class="price">₹3,999</div>
+            <p class="price-desc">Best for clinics, gyms, tutors, and local shops getting online fast.</p>
+            <ul class="price-features">
+              <li>Custom 1-page responsive design</li>
+              <li>WhatsApp &amp; Click-to-Call buttons</li>
+              <li>Google Maps location embed</li>
+              <li>5-day delivery &amp; 2 revision rounds</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full" data-plan="1-Page Business Site (₹3,999)">
+              Choose Starter
+            </a>
+          </article>
+
+          <article class="price-card price-featured">
+            <div class="featured-badge">Most Popular</div>
+            <span class="mono-tag">GROWTH</span>
+            <h3>Multi-Page Website</h3>
+            <div class="price">₹8,999</div>
+            <p class="price-desc">Best for growing businesses that need dedicated service &amp; booking pages.</p>
+            <ul class="price-features">
+              <li>Up to 5 custom-designed pages</li>
+              <li>UI/UX tailored to your customers</li>
+              <li>Appointment / inquiry form integration</li>
+              <li>Speed optimization &amp; basic SEO setup</li>
+              <li>7–10 day delivery &amp; 3 revision rounds</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full" data-plan="Multi-Page Website (₹8,999)">
+              Get Started
+            </a>
+          </article>
+
+          <article class="price-card">
+            <span class="mono-tag">REDESIGN</span>
+            <h3>UI/UX Refresh</h3>
+            <div class="price">₹2,999+</div>
+            <p class="price-desc">Best if you already have a website that looks outdated or breaks on mobile.</p>
+            <ul class="price-features">
+              <li>Modern UI/UX overhaul</li>
+              <li>Mobile responsiveness fixes</li>
+              <li>Cleaner layout &amp; stronger call-to-actions</li>
+              <li>3–5 day turnaround</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full" data-plan="UI/UX Refresh (₹2,999+)">
+              Request Redesign
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="mono-tag">LET'S WORK TOGETHER</span>
+          <h2>Want a free homepage concept for your business?</h2>
+          <p>
+            Tell me a little about your business (or send your current website link), and I’ll get
+            back within 24 hours with ideas—no obligation.
+          </p>
+
+          <div class="contact-links">
+            <a
+              href="https://wa.me/919805904952"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item"
+            >
+              <span class="contact-label">WhatsApp</span>
+              <strong>+91 98059 04952</strong>
+            </a>
+            <a href="mailto:pratyush.sh.00007@gmail.com" class="contact-item">
+              <span class="contact-label">Email</span>
+              <strong>pratyush.sh.00007@gmail.com</strong>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/pratyush-sharma-a5a776404"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item"
+            >
+              <span class="contact-label">LinkedIn</span>
+              <strong>linkedin.com/in/pratyush-sharma-a5a776404</strong>
+            </a>
+            <a
+              href="https://github.com/pratyush-sh07"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item"
+            >
+              <span class="contact-label">GitHub</span>
+              <strong>github.com/pratyush-sh07</strong>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="inquiryForm">
+          <h3>Send a quick inquiry</h3>
+
+          <label>
+            <span>Your Name</span>
+            <input type="text" name="name" placeholder="e.g., Rahul Verma" required />
+          </label>
+
+          <label>
+            <span>Business Name / Type</span>
+            <input type="text" name="business" placeholder="e.g., Apex Dental Clinic" required />
+          </label>
+
+          <label>
+            <span>Package Interest</span>
+            <select name="plan" id="planSelect">
+              <option value="Free Homepage Concept">Free Homepage Concept</option>
+              <option value="1-Page Business Site (₹3,999)">1-Page Business Site (₹3,999)</option>
+              <option value="Multi-Page Website (₹8,999)">Multi-Page Website (₹8,999)</option>
+              <option value="UI/UX Refresh (₹2,999+)">UI/UX Refresh (₹2,999+)</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Project Details</span>
+            <textarea
+              name="message"
+              rows="4"
+              placeholder="Share what your business does, your city, or any current website link..."
+              required
+            ></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-primary btn-full" id="whatsappBtn">
+              Send via WhatsApp
+            </button>
+            <button type="submit" class="btn btn-outline btn-full">Send via Email</button>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Pratyush Sharma. Designed &amp; built for local businesses.</p>
+      <div class="footer-links">
+        <a href="https://wa.me/919805904952" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.linkedin.com/in/pratyush-sharma-a5a776404" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/pratyush-sh07" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:pratyush.sh.00007@gmail.com">Email</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
